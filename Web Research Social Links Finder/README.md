@@ -8,11 +8,11 @@ Automated n8n workflows to research websites and extract social media links usin
 |----------|---------------|----------|
 | `template-direct-urls.json` | None - direct URL input | Testing, known websites |
 | `template-serpapi.json` | SerpAPI (100 free/mo) | General web research |
-| `template.json` | Google Custom Search | High volume (100/day free) |
+| `template.json` | Google Custom Search | Only until January 1, 2027, see below |
 
 ## Quick Start (Direct URLs - No Search API)
 
-1. Get a **Gemini API Key** from [Google AI Studio](https://makersuite.google.com/app/apikey) (free)
+1. Get a **Gemini API Key** from [Google AI Studio](https://aistudio.google.com/apikey) (free)
 2. Import `template-direct-urls.json` into n8n
 3. Edit the **URL List** node:
    ```json
@@ -34,7 +34,8 @@ Automated n8n workflows to research websites and extract social media links usin
 - Use `template-serpapi.json`
 
 ### Option B: Google Custom Search
-- **100 free searches/day**
+- **Google shuts this API down on January 1, 2027** and [no longer accepts new customers](https://developers.google.com/custom-search/v1/overview). Use `template-serpapi.json` instead
+- **100 free searches/day** until then
 - Setup at [Programmable Search Engine](https://programmablesearchengine.google.com/)
 - Get API key from [Google Cloud Console](https://console.cloud.google.com/apis/credentials)
 - Use `template.json`
@@ -120,9 +121,16 @@ Input (Search/URLs)
 
 | Service | Free Limit |
 |---------|------------|
-| Gemini 1.5 Flash | 60 req/min, 1M tokens/day |
+| Gemini Flash | See [current limits](https://ai.google.dev/gemini-api/docs/rate-limits) |
 | SerpAPI | 100 searches/month |
 | Google Custom Search | 100 searches/day |
+
+The workflows use `gemini-flash-latest`, which always points to the current Flash model.
+
+## Security
+
+- The API keys sit in the workflow, so clear them before you export or share it.
+- The Gemini key is sent in a header. In the address it would show up in error messages and logs.
 
 ## Troubleshooting
 

@@ -1270,7 +1270,7 @@ Then AI Optimizer generates:
 
 1. **Verify API key format:**
    ```json
-   "jsonQuery": "={\"key\": \"AIzaSyABcdEfGhIjKlMnOpQrStUvWxYz1234567\"}"
+   "jsonQuery": "={\"key\": \"YOUR_GEMINI_API_KEY\"}"
    ```
    - Must be inside quotes
    - Must have `key` field

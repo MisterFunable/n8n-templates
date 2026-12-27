@@ -268,6 +268,7 @@ If you find yourself using HTTP Request for a service that has an integration:
     - Consider creating `-enhanced` or `-variant` versions for different approaches
 
 **Quality Checklist Before Sharing:**
+- [ ] `python3 scripts/check_templates.py` passes (it also runs on every push)
 - [ ] All nodes have descriptive names
 - [ ] Configuration node exists with all settings
 - [ ] Using integration nodes instead of HTTP where possible

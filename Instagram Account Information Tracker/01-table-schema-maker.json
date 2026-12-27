@@ -256,6 +256,7 @@
     {
       "parameters": {
         "httpMethod": "POST",
+        "authentication": "headerAuth",
         "path": "create-table",
         "responseMode": "responseNode",
         "options": {}
@@ -300,7 +301,7 @@
     },
     {
       "parameters": {
-        "content": "## Table Schema Maker\n\nThis workflow creates table schemas for either n8n Data Tables or Airtable based on a JSON schema definition.\n\n### How to Use:\n\n1. **Configure Schema Source**:\n   - In the Configuration node, set:\n     - `schemaSource`: 'manual' or 'file'\n     - If 'file': provide path in `schemaFilePath`\n     - If 'manual': paste JSON in `schemaJSON`\n\n2. **Schema Format**:\n   ```json\n   {\n     \"tableName\": \"Your Table Name\",\n     \"backend\": \"n8n\" or \"airtable\",\n     \"fields\": [\n       {\n         \"name\": \"fieldName\",\n         \"type\": \"string\",\n         \"description\": \"Field description\",\n         \"required\": false,\n         \"options\": {}\n       }\n     ]\n   }\n   ```\n\n3. **Run the Workflow**:\n   - Execute manually or trigger via webhook\n   - Receive schema configuration and instructions\n\n### Notes:\n- n8n Data Tables must be created manually in UI\n- Airtable tables can be created via API or manually\n- See field-types-reference.md for all supported field types",
+        "content": "## Table Schema Maker\n\n**Webhook:** calls need a Header Auth credential. Create one in the Webhook Trigger node before you activate the workflow.\n\nThis workflow creates table schemas for either n8n Data Tables or Airtable based on a JSON schema definition.\n\n### How to Use:\n\n1. **Configure Schema Source**:\n   - In the Configuration node, set:\n     - `schemaSource`: 'manual' or 'file'\n     - If 'file': provide path in `schemaFilePath`\n     - If 'manual': paste JSON in `schemaJSON`\n\n2. **Schema Format**:\n   ```json\n   {\n     \"tableName\": \"Your Table Name\",\n     \"backend\": \"n8n\" or \"airtable\",\n     \"fields\": [\n       {\n         \"name\": \"fieldName\",\n         \"type\": \"string\",\n         \"description\": \"Field description\",\n         \"required\": false,\n         \"options\": {}\n       }\n     ]\n   }\n   ```\n\n3. **Run the Workflow**:\n   - Execute manually or trigger via webhook\n   - Receive schema configuration and instructions\n\n### Notes:\n- n8n Data Tables must be created manually in UI\n- Airtable tables can be created via API or manually\n- See field-types-reference.md for all supported field types",
         "height": 464.8453462916896,
         "width": 389.0112583080106,
         "color": 5
