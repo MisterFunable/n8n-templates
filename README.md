@@ -1,7 +1,7 @@
 <div align="right">
 
 [![n8n Creator](https://img.shields.io/badge/n8n-Creator-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/creators/misterfunable/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mister.funable)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@funable)
 
 </div>
 
@@ -28,6 +28,7 @@ A curated collection of n8n automation templates for social media management, Yo
 | Template | Description | Tested | n8n.io |
 |----------|-------------|--------|--------|
 | [Instagram to X](./Instagram%20to%20X) | Automatically cross-post your Instagram content to X (Twitter) | ✅ | - |
+| [Instagram to Twitter](./Instagram%20to%20Twitter) | Cross-post Instagram videos with the video attached, plus a version that sorts out NSFW posts with AI | ⏳ | - |
 | [Instagram Auto Accept Collabs](./Instagram%20Auto%20Accept%20Collabs) | Automatically accept or decline collaboration invites on Instagram | ⏳ | - |
 | [Upload from Instagram to YouTube](./Upload%20from%20Instagram%20To%20YouTube) | Download Instagram videos and upload to YouTube with optimized metadata | ✅ | [View](https://n8n.io/workflows/12773-batch-upload-instagram-reels-to-youtube-with-scheduled-delays/) |
 
@@ -49,6 +50,7 @@ A curated collection of n8n automation templates for social media management, Yo
 |----------|-------------|--------|--------|
 | [Instagram Account Information Tracker](./Instagram%20Account%20Information%20Tracker) | Track Instagram metrics with n8n Data Tables or Airtable backend | ⏳ | - |
 | [Instagram Video Backup to Google Drive](./Instagram%20Video%20Backup%20to%20Google%20Drive) | Automated backup of Instagram videos with searchable JSON metadata catalog | ⏳ | - |
+| [YouTube Video Backup to Google Drive](./YouTube%20Video%20Backup%20to%20Google%20Drive) | Back up your channel's videos, thumbnails and metadata, with a second workflow to upload them again (no README yet) | ⏳ | - |
 
 ### Content Automation Systems
 
@@ -141,17 +143,17 @@ Most templates can run entirely on free tiers:
 
 Explore my n8n guides on Medium for in-depth tutorials:
 
-### [n8n Article Collection](https://medium.com/@mister.funable/list/n8n-fc9fe38c3afe)
+### [n8n Article Collection](https://medium.com/@funable/list/n8n-fc9fe38c3afe)
 
 #### Workflow Guides
-- [n8n Nodes You Should Know (But Probably Don't)](https://medium.com/@mister.funable/n8n-nodes-you-should-know-but-probably-dont-06d61b77c457)
-- [How to Publish Your n8n Template](https://medium.com/@mister.funable/how-to-publish-your-n8n-template-375832d8efd7)
-- [Getting Instagram Posts with n8n (The Simple Way Part 1)](https://medium.com/@mister.funable/getting-instagram-posts-with-n8n-the-simple-way-part-1-c66cb5217054)
+- [n8n Nodes You Should Know (But Probably Don't)](https://medium.com/@funable/n8n-nodes-you-should-know-but-probably-dont-06d61b77c457)
+- [How to Publish Your n8n Template](https://medium.com/@funable/how-to-publish-your-n8n-template-375832d8efd7)
+- [Getting Instagram Posts with n8n (The Simple Way Part 1)](https://medium.com/@funable/getting-instagram-posts-with-n8n-the-simple-way-part-1-c66cb5217054)
 
 #### Local Setup and Infrastructure
-- [Running n8n Locally with Ngrok](https://medium.com/@mister.funable/running-n8n-locally-with-ngrok-734af69e1530)
-- [Backing Up n8n When the Data Lives in a Docker Volume](https://medium.com/@mister.funable/backing-up-n8n-when-the-data-lives-in-a-docker-volume-62e200d79172)
-- [How (Not) to Work with Local Files in n8n](https://medium.com/@mister.funable/how-not-to-work-with-local-files-in-n8n-8c4545a3f2b2)
+- [Running n8n Locally with Ngrok](https://medium.com/@funable/running-n8n-locally-with-ngrok-734af69e1530)
+- [Backing Up n8n When the Data Lives in a Docker Volume](https://medium.com/@funable/backing-up-n8n-when-the-data-lives-in-a-docker-volume-62e200d79172)
+- [How (Not) to Work with Local Files in n8n](https://medium.com/@funable/how-not-to-work-with-local-files-in-n8n-8c4545a3f2b2)
 
 ---
 
@@ -163,6 +165,8 @@ Several templates are marked ⏳ and need end-to-end testing:
 - Trend Reshare System
 - Instagram Account Information Tracker
 - Instagram Video Backup to Google Drive
+- Instagram to Twitter
+- YouTube Video Backup to Google Drive
 - Instagram Auto Accept Collabs
 - ADR Researcher
 - Web Research Social Links Finder
